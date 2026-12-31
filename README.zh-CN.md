@@ -15,7 +15,7 @@
 | 菜单 / 文字透明度闪烁修复 | **开启** | `FixAllAlphaFlickerLoops=1` | 自动压平 30 Hz 循环阶跃式透明度闪烁动画（`softblink`、`hardblink`、地图/送货信息等） |
 | HUD 提示与放大外圈闪烁修复 | **开启** | `FixHudBlinkers=1`、`FixHudStrobeBursts=1` | 压平短循环 `DSUIHUD*BlinkerAnimation` 闪烁并平滑长循环中的单帧爆闪 |
 | 3D `FlickerLight` 灯光柔和化 | 关闭 | `SoftenFlickerLights=1` | 柔化硬跳变随机抖动灯光（如私人套间蓝光/全息投影）；`FlickerLightSteady=1` 可完全常亮 |
-| DLSS 参数现代化 | 关闭 | `DlssTweaks=1` | 动态读取 `Create.Flags`，关闭已弃用 `DoSharpening`、开启 `AutoExposure`、切换 `Preset K` 并保持中性锐化 `0.0`（保留正常 DLSS 缩放，`DlssForceDLAA=0`） |
+| DLSS 参数现代化 | 关闭 | `DlssTweaks=1` | 动态读取 `Create.Flags`，关闭已弃用 `DoSharpening`、开启 `AutoExposure`、切换 `Preset K`；默认尊重游戏内锐化滑条（`DlssForceNeutralSharpness=0`）并保留正常 DLSS 缩放（`DlssForceDLAA=0`） |
 
 > **说明**：加载界面旋转五角星的单帧闪烁属于其自身精灵/控件动画，并非 `ElemBlinker` 驱动，本 Mod 不会改动它。
 

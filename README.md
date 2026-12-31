@@ -15,7 +15,7 @@ Out of the box, **only the UI & HUD flicker fixes are enabled**. Optional visual
 | Menu / Text UI Flicker Fix | **ON** | `FixAllAlphaFlickerLoops=1` | Flattens looping 30 Hz step-interpolated opacity flicker (`softblink`, `hardblink`, map/delivery text & icons) |
 | HUD Prompt & Ring Flicker Fix | **ON** | `FixHudBlinkers=1`, `FixHudStrobeBursts=1` | Flattens short looping `DSUIHUD*BlinkerAnimation` flicker (e.g. zoom ring, prompt glows) and smooths 1-frame strobe bursts |
 | 3D `FlickerLight` Softening | OFF | `SoftenFlickerLights=1` | Smooths harsh jitter lights (e.g. private room blue hologram/wall light); `FlickerLightSteady=1` locks at `1.0` |
-| DLSS Parameter Modernization | OFF | `DlssTweaks=1` | Updates legacy DLSS 2.3.7 defaults (`AutoExposure=1`, disables `DoSharpening`, `Preset K`, `Sharpness=0.0`); keeps normal upscaling (`DlssForceDLAA=0`) |
+| DLSS Parameter Modernization | OFF | `DlssTweaks=1` | Updates legacy DLSS 2.3.7 defaults (`AutoExposure=1`, disables `DoSharpening`, `Preset K`); respects in-game sharpening slider (`DlssForceNeutralSharpness=0`) and keeps normal upscaling (`DlssForceDLAA=0`) |
 
 > **Note:** The rotating loading-screen 5-point star flash is baked into its own widget/sprite animation rather than `ElemBlinker` and is intentionally left untouched.
 

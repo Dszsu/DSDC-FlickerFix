@@ -35,7 +35,7 @@ struct Config {
     bool     dlssTweaks                = false;
     bool     dlssAutoExposure          = true;
     bool     dlssDisableDoSharpening   = true;
-    bool     dlssForceNeutralSharpness = true;
+    bool     dlssForceNeutralSharpness = false;
     bool     dlssForceDLAA             = false;
     uint32_t dlssPreset                = 11; // 11 = Transformer Preset K
 
