@@ -58,3 +58,7 @@ build.bat test    :: 编译 dxgi.dll 并运行离线定位单元测试
 - `dxgi.dll`
 - `ds_uiflicker_fix.ini`
 - `README.md` / `README.zh-CN.md`（可选）
+
+## 开源协议
+
+本项目采用 [GNU General Public License v3.0](LICENSE)（GPL-3.0）协议开源。

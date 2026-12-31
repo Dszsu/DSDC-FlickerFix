@@ -59,3 +59,7 @@ When publishing a GitHub Release archive, include both files together at the arc
 - `dxgi.dll`
 - `ds_uiflicker_fix.ini`
 - `README.md` / `README.zh-CN.md` (optional)
+
+## License
+
+Licensed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0).
