@@ -1,0 +1,11 @@
+build/
+release/
+*.zip
+*.dll
+*.obj
+*.lib
+*.exp
+*.pdb
+*.log
+*.bak
+.vs/
